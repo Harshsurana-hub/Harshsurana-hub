@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T06:17:45.798957+00:00",
+  "generated_at": "2026-12-27T06:04:28.562044+00:00",
   "followers": 2,
   "repos": 43,
   "stars": 0,
-  "prs": 63,
+  "prs": 64,
   "merged": 32,
   "issues": 1,
   "languages": {
@@ -18,41 +18,6 @@
     "Shell": 1956
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "level": 0,
@@ -1871,7 +1836,12 @@
     {
       "date": "2026-12-26",
       "level": 1,
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-27",
+      "level": 0,
+      "count": 0
     }
   ]
 }
